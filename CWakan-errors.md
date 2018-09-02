@@ -1,0 +1,1 @@
+If the software detects an error within the programm, either at runtime or during parsing, it will output a error massage of the form `Error: `
