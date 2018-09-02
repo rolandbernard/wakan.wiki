@@ -1,5 +1,5 @@
 CWakan takes one or more files as input over command line arguments.
-Every file will be executed in the the same environment and in order from left to right.
+Every file will be executed in the the same environment and from left to right.
 >E.g.: `./wakan file1.wk file2.wk`
 This will first ececute `file1.wk` and subsequently `file2.wk`.
 
