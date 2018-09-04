@@ -1,6 +1,6 @@
 This page explains some of the notation and some definitions used in this wiki to describe the language.
 * `P` denotes a string representing a program. `P` might, depending on the context it is used in, also refer to the program represented by the string P.
-* `E` denotes a string representing an Expression. Like `P` it might also refer to the Expression itself in some context. `E` might also be used with an index flowing it `E1` to clarify later explanations.
+* `E` denotes an expression representing an operation. Like `P` it might also refer to the operation itself in some context. `E` might also be used with an index flowing it `E1` to clarify later explanations.
 * `N` denotes a number token.
 * `S` denotes a string token.
 * `B` denotes a boolean token.
