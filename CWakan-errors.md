@@ -11,4 +11,4 @@ There are three groups of errors the software can recognize:
   * Non-scalar condition error: This means one of your condition contains more than one object, which is not currently supported by the language.
   * Non-integer error: This means that a object, given as input to an operation requiring integers, wasn't an integer. This doesn't apply to list or string indexing since there indexes get rounded.
   * Unsupported *** error: This means that a certain feature is not currently implement.
-  * Stack overflow: This means that the program reached the last 1% of the stack. This might be because of a function that calls itself forever.
+  * Stack overflow: This means that the program reached the last 1% of the stack. This might be because of a function that calls itself forever. This error only exists on Linux since it uses <sys/resource.h>.
