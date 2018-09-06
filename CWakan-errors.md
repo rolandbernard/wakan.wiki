@@ -1,4 +1,4 @@
-If the software detects an error within the program, either at runtime or during parsing, it will output a error massage of the form `Error: **** (Aborting processes)` and subsequently abort the process.
+If the software detects an error within the program, either at runtime or during parsing, it will output a error massage of the form `Error: ****` and subsequently end the process.
 If you experience any other errors, like for example a segmentation fault, please report the error by creating a bug report in the issues section.
 
 There are three groups of errors the software can recognize:
